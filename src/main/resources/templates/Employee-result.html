@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Employee Details</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #eef2f7;
+            text-align: center;
+            padding-top: 60px;
+        }
+
+        h2 {
+            color: #283593;
+        }
+
+        .card {
+            background-color: white;
+            display: inline-block;
+            padding: 25px 40px;
+            border-radius: 12px;
+            box-shadow: 0px 0px 15px rgba(0,0,0,0.15);
+            text-align: left;
+            min-width: 280px;
+        }
+
+        p {
+            font-size: 16px;
+            margin: 12px 0;
+        }
+
+        span {
+            font-weight: bold;
+            color: #1565c0;
+        }
+
+        .error {
+            color: red;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .btn {
+            margin-top: 20px;
+            display: inline-block;
+            background-color: #2c3e50;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 6px;
+        }
+
+        .btn:hover {
+            background-color: #1a252f;
+        }
+    </style>
+</head>
+
+<body>
+
+<h2>Employee Details</h2>
+
+<!-- ✅ Employee FOUND -->
+<div th:if="${employee != null}" class="card">
+
+    <p>ID : <span th:text="${employee.eid}"></span></p>
+    <p>Name : <span th:text="${employee.ename}"></span></p>
+    <p>Salary : <span th:text="${employee.esal}"></span></p>
+
+</div>
+
+<!-- ❌ Employee NOT FOUND -->
+<div th:if="${employee == null}">
+    <p class="error">Employee Not Found</p>
+</div>
+
+<!-- 🔙 Back to Home Button -->
+<br><br>
+<a href="/" class="btn">Back to Home</a>
+
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Employee</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f2f6ff;
+            text-align: center;
+        }
+
+        h2 {
+            color: #2c3e50;
+            margin-top: 40px;
+        }
+
+        .form-box {
+            background-color: white;
+            width: 350px;
+            margin: auto;
+            margin-top: 30px;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+        }
+
+        input[type="text"] {
+            width: 90%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+
+        input[type="submit"] {
+            background-color: #27ae60;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            width: 100%;
+            font-size: 16px;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #219150;
+        }
+
+        label {
+            float: left;
+            margin-left: 15px;
+            font-weight: bold;
+            color: #333;
+        }
+    </style>
+</head>
+
+<body>
+
+<h2>Add Employee</h2>
+
+<div class="form-box">
+
+    <form action="/save" method="post">
+
+        <label>Name :</label>
+        <input type="text" name="ename" placeholder="Enter name">
+
+        <label>Salary :</label>
+        <input type="text" name="esal" placeholder="Enter salary">
+
+        <input type="submit" value="Save">
+
+    </form>
+
+</div>
+
+</body>
+</html>
